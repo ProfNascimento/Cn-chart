@@ -15,8 +15,7 @@ Consider, as the tolerance region, the level set of the density $h$ with prespec
 
 In other words, $`\hat{c}_n`$ is the $\alpha$-th quantile of the random variable $`\hat{h}_n(\boldsymbol{X})`$, with $`\boldsymbol{X} \sim \hat{h}_n`$, and its run-length theory derived from the proposed $C_n$-Chart. For instance, the brass-steel thermostats monitoring results:
 
-<img width="2947" height="2248" alt="Cn-chart2" src="https://github.com/user-attachments/assets/27877d85-47c5-49b9-a3bb-ab3d80befa23" />
-
+<img width="2843" height="2264" alt="Cn-chart2" src="https://github.com/user-attachments/assets/04be1eb2-3c02-468a-abb5-52b85de80a0b" />
 
 The R script associated with the SUPPLEMENTARY MATERIAL (Regression Extensions) includes two case studies: 
 
